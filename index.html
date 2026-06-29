@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Checker</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+      <h2>Result Checker</h2>
+
+    <input type="text" id="name" placeholder="Enter your name" />
+    <input type="number" id="score" placeholder="Enter your score" />
+
+    <button type="button" onclick="addStudent()">Add Student</button>
+
+    <p id="result"></p>
+
+    <table border="1" style="width:100%; margin-top:15px;">
+        <thead>
+        <tr>
+        <th>Name</th>
+        <th>Score</th>
+        <th>Grade</th>
+        </tr>
+        </thead>
+    <tbody id="tableBody"></tbody>
+    </table>
+    </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
